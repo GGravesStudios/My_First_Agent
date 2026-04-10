@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Output & logs
+output/
+*.log
+
+# Node
+node_modules/
+.next/
+dist/
+
+# Scratch
+scratch/
