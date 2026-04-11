@@ -259,8 +259,6 @@ Before publishing any prototype to your portfolio:
 | Calendar                          | ID                                                        | Role         |
 |-----------------------------------|-----------------------------------------------------------|--------------|
 | Primary                           | `imagineer1994@gmail.com`                                 | Owner        |
-| Square Appointments               | `rk6ia4k6s4dmep9bf10gqh4ki4@group.calendar.google.com`   | Owner        |
-| Berkeley Transfer Mentor          | `c_classroomf492112a@group.calendar.google.com`           | FreeBusy     |
 | US Holidays                       | `en.usa#holiday@group.v.calendar.google.com`              | Reader       |
 
 **Timezone:** `America/Los_Angeles`
@@ -385,4 +383,4 @@ When I say **"weekly plan"** or **"plan my week"**:
 
 ---
 
-*Last updated: 2026-04-10*
+*Last updated: 2026-04-11*
